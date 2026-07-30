@@ -1,0 +1,57 @@
+[
+  {
+    "ticker": "AAPL",
+    "company_name": "Apple Inc.",
+    "country": "USA",
+    "exchange": ["NASDAQ"],
+    "tickers": {"NASDAQ": "AAPL"},
+    "ISIN": "US0378331005",
+    "website": "https://www.apple.com",
+    "website_status": "found",
+    "yfinance_symbol": "AAPL"
+  },
+  {
+    "ticker": "MSFT",
+    "company_name": "Microsoft Corporation",
+    "country": "USA",
+    "exchange": ["NASDAQ"],
+    "tickers": {"NASDAQ": "MSFT"},
+    "ISIN": null,
+    "website": "https://www.microsoft.com",
+    "website_status": "found",
+    "yfinance_symbol": "MSFT"
+  },
+  {
+    "ticker": "RELIANCE",
+    "company_name": "Reliance Industries Limited",
+    "country": "India",
+    "exchange": ["NSE"],
+    "tickers": {"NSE": "RELIANCE"},
+    "ISIN": null,
+    "website": null,
+    "website_status": "pending",
+    "yfinance_symbol": "RELIANCE.NS"
+  },
+  {
+    "ticker": "TCS",
+    "company_name": "Tata Consultancy Services Limited",
+    "country": "India",
+    "exchange": ["NSE", "BSE"],
+    "tickers": {"NSE": "TCS", "BSE": "532540"},
+    "ISIN": null,
+    "website": null,
+    "website_status": "pending",
+    "yfinance_symbol": "TCS.NS"
+  },
+  {
+    "ticker": "GOOGL",
+    "company_name": "Alphabet Inc.",
+    "country": "USA",
+    "exchange": ["NASDAQ"],
+    "tickers": {"NASDAQ": "GOOGL"},
+    "ISIN": null,
+    "website": "https://abc.xyz",
+    "website_status": "found",
+    "yfinance_symbol": "GOOGL"
+  }
+]
